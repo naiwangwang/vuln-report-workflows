@@ -124,7 +124,7 @@ python3 <本地工具目录>/submit_qlu.py          # 每校一个配置脚本�
 | 厂商字段 | `#qrm-input` 搜校名→点下拉 cid | **已预填，禁止重选**——别动 `#qrm-input`，只需 blur；`select_company_id` 自动带 cid |
 | 可测资产 | 手填 host | 专属页自动带出可测资产范围表（域名/m1 等），`input[name=host]` 填主测域名即可 |
 | `#selCate` | 手动 `=1` | **服务端 disabled**，别试图设置，verify 读值确认 `1` 即可 |
-| 活动 `#active_id_sel` / 任务 | 活动 `=199` | **活动/任务都留空**（企业页 option 199 服务端 disabled、`li.noMust` 非必填、`mission_id` 无选项——留空是正确行为） |
+| 活动 `#active_id_sel` / 任务 | 活动 `=199` | 通用口径=**有就选、没有留空**；企业页 option 199 服务端 disabled、`li.noMust` 非必填、`mission_id` 无选项——此处留空符合「没有就空着」，是正确行为 |
 | 行业 | `#industry1=教育` → 勾 `id="53"` | **`#industry1=17`（互联网和相关服务）→ 等 AJAX 渲染出 `#industry2 input[id="331"]` 再勾**，循环等元素出现（最多 20×300ms），勾完复查 `checked` |
 | 地区 | 学校所在省市区 | **企业注册地**（如 浙江省/金华市/婺城区）；直辖市同坑：北京先选「北京城区」 |
 | 归属证明图 | 备案图 + 爱站图都进 detail | **只放 ICP 备案图**（爱站截图不进 detail/media） |

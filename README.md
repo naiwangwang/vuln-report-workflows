@@ -106,8 +106,8 @@
 
 ## 相关项目
 
-- [zhychy/web-src-exploit](https://github.com/zhychy/web-src-exploit) — 挖洞之前：Web 作战手册（判据总纲 + 28 份手法索引）
-- [zhychy/modian-exam-engine](https://github.com/zhychy/modian-exam-engine) — 单文件 HTML 刷题引擎
+- [naiwangwang/web-src-exploit](https://github.com/naiwangwang/web-src-exploit) — 挖洞之前：Web 作战手册（判据总纲 + 28 份手法索引）
+- [naiwangwang/modian-exam-engine](https://github.com/naiwangwang/modian-exam-engine) — 单文件 HTML 刷题引擎
 
 ## License
 
